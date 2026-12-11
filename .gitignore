@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+/dist/
+/localization/source-index.json
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local editor files
+.vs/
+*.user
+*.suo
+.idea/
+.vscode/
+*.log
+*.tmp

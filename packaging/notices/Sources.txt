@@ -1,0 +1,11 @@
+BepInEx 5.4.23.5 Windows x64 — official binaries, unmodified:
+https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5
+
+Unity Doorstop 4.5.0 (winhttp.dll) — binaries provided by BepInEx, unmodified:
+https://github.com/NeighTools/UnityDoorstop/releases/tag/v4.5.0
+Corresponding Doorstop source is included in UnityDoorstop-4.5.0-source.zip.
+
+BepInEx bundles HarmonyX, Mono Cecil and MonoMod; their licenses are included.
+LanaPixel by eishiya, 11 px Square font (SIL OFL 1.1), distributed unmodified:
+https://fontpixel.com/en/fonts/lana-pixel/
+The font's license is in the plugin directory.
